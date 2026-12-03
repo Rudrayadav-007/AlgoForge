@@ -1,9 +1,9 @@
 services:
-  leetcode-postgres:
+  algoforge-postgres:
     image: postgres:17
-    container_name: leetcode_db
+    container_name: algoforge_db
     environment:
-      POSTGRES_DB: leetcode
+      POSTGRES_DB: algoforge
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres123
     ports:
